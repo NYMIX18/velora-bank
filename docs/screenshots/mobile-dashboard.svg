@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="900" viewBox="0 0 430 900" role="img" aria-labelledby="title desc">
+  <title id="title">Velora mobile dashboard preview</title>
+  <desc id="desc">Illustrative phone mockup of the Velora demo banking dashboard with a fictional balance and activity.</desc>
+  <defs>
+    <linearGradient id="phone" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17263d"/>
+      <stop offset="1" stop-color="#080d16"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#080d16" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="430" height="900" fill="#eef0f4"/>
+  <rect x="17" y="12" width="396" height="876" rx="48" fill="#111827" filter="url(#shadow)"/>
+  <rect x="28" y="23" width="374" height="854" rx="39" fill="#f5f6f8"/>
+  <rect x="151" y="29" width="128" height="23" rx="12" fill="#111827"/>
+  <text x="52" y="54" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#172033">9:41</text>
+  <g fill="#172033">
+    <rect x="342" y="43" width="3" height="7" rx="1"/><rect x="348" y="40" width="3" height="10" rx="1"/><rect x="354" y="37" width="3" height="13" rx="1"/>
+    <rect x="365" y="39" width="19" height="11" rx="3" fill="none" stroke="#172033" stroke-width="1.5"/><rect x="384" y="42" width="2" height="5" rx="1"/><rect x="368" y="42" width="12" height="5" rx="1"/>
+  </g>
+  <circle cx="65" cy="99" r="22" fill="#111c2f"/>
+  <text x="65" y="105" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#d6b477">A</text>
+  <text x="99" y="91" font-family="Arial,sans-serif" font-size="11" fill="#8993a3">Good morning,</text>
+  <text x="99" y="111" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#172033">Alex Morgan</text>
+  <circle cx="363" cy="99" r="20" fill="#ffffff"/>
+  <path d="M357 102v-5a6 6 0 0 1 12 0v5l3 4h-18z" fill="none" stroke="#172033" stroke-width="1.7" stroke-linejoin="round"/>
+  <circle cx="367" cy="91" r="3" fill="#d6b477"/>
+  <text x="48" y="153" font-family="Arial,sans-serif" font-size="22" font-weight="800" fill="#172033">Your money,</text>
+  <text x="48" y="179" font-family="Arial,sans-serif" font-size="22" font-weight="800" fill="#172033">your world.</text>
+  <rect x="46" y="199" width="338" height="205" rx="23" fill="url(#phone)"/>
+  <text x="68" y="232" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.3" fill="#b8c1cf">TOTAL ACCOUNT BALANCE</text>
+  <text x="68" y="277" font-family="Arial,sans-serif" font-size="31" font-weight="800" fill="#ffffff">KES 248,650.00</text>
+  <circle cx="73" cy="307" r="7" fill="#d6b477"/>
+  <text x="87" y="311" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#b8c1cf">Demo ledger balance</text>
+  <path d="M68 335h294" stroke="#ffffff" stroke-opacity=".16"/>
+  <text x="68" y="356" font-family="Arial,sans-serif" font-size="8" letter-spacing=".8" fill="#b8c1cf">DEMO ACCOUNT NUMBER</text>
+  <text x="68" y="378" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">VL A14C9E02837B</text>
+  <text x="270" y="356" font-family="Arial,sans-serif" font-size="8" letter-spacing=".8" fill="#b8c1cf">ACCOUNT TYPE</text>
+  <text x="270" y="378" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#ffffff">Demo</text>
+  <text x="48" y="443" font-family="Arial,sans-serif" font-size="16" font-weight="800" fill="#172033">Quick actions</text>
+  <g font-family="Arial,sans-serif" font-size="10" font-weight="700" text-anchor="middle">
+    <rect x="53" y="459" width="64" height="57" rx="17" fill="#e8ebf0"/><path d="M85 475v19m-7-7 7 7 7-7" fill="none" stroke="#0b1220" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="85" y="532" fill="#172033">Send</text>
+    <rect x="137" y="459" width="64" height="57" rx="17" fill="#e6f3ef"/><path d="M169 493v-19m-7 7 7-7 7 7" fill="none" stroke="#249b78" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><text x="169" y="532" fill="#172033">Receive</text>
+    <rect x="221" y="459" width="64" height="57" rx="17" fill="#f4eddf"/><path d="M243 475h20v19h-20zM247 480h12m-12 5h12m-12 5h8" fill="none" stroke="#9b762f" stroke-width="1.8" stroke-linejoin="round"/><text x="253" y="532" fill="#172033">Pay bills</text>
+    <rect x="305" y="459" width="64" height="57" rx="17" fill="#e8ebf0"/><circle cx="325" cy="487" r="2" fill="#111c2f"/><circle cx="337" cy="487" r="2" fill="#111c2f"/><circle cx="349" cy="487" r="2" fill="#111c2f"/><text x="337" y="532" fill="#172033">More</text>
+  </g>
+  <text x="48" y="577" font-family="Arial,sans-serif" font-size="16" font-weight="800" fill="#172033">This month</text>
+  <rect x="46" y="590" width="160" height="76" rx="16" fill="#ffffff"/>
+  <rect x="221" y="590" width="163" height="76" rx="16" fill="#ffffff"/>
+  <text x="64" y="614" font-family="Arial,sans-serif" font-size="9" fill="#8993a3">MONEY IN</text>
+  <text x="64" y="642" font-family="Arial,sans-serif" font-size="18" font-weight="800" fill="#249b78">KES 12,500</text>
+  <text x="239" y="614" font-family="Arial,sans-serif" font-size="9" fill="#8993a3">MONEY OUT</text>
+  <text x="239" y="642" font-family="Arial,sans-serif" font-size="18" font-weight="800" fill="#172033">KES 4,200</text>
+  <text x="48" y="709" font-family="Arial,sans-serif" font-size="16" font-weight="800" fill="#172033">Recent activity</text>
+  <text x="354" y="709" text-anchor="end" font-family="Arial,sans-serif" font-size="10" font-weight="700" fill="#8993a3">See all</text>
+  <rect x="46" y="724" width="338" height="104" rx="17" fill="#ffffff"/>
+  <circle cx="77" cy="756" r="17" fill="#e6f3ef"/><path d="M77 747v18m-6-6 6 6 6-6" fill="none" stroke="#249b78" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="106" y="752" font-family="Arial,sans-serif" font-size="12" font-weight="700" fill="#172033">Jordan Lee</text>
+  <text x="106" y="770" font-family="Arial,sans-serif" font-size="9" fill="#8993a3">Today · Incoming transfer</text>
+  <text x="361" y="760" text-anchor="end" font-family="Arial,sans-serif" font-size="11" font-weight="800" fill="#249b78">+KES 12,500</text>
+  <path d="M64 787h302" stroke="#e9ecf1"/>
+  <circle cx="77" cy="808" r="13" fill="#f4eddf"/><path d="M72 808h10m-4-4 4 4-4 4" fill="none" stroke="#9b762f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="106" y="805" font-family="Arial,sans-serif" font-size="11" font-weight="700" fill="#172033">Cafe Nia</text>
+  <text x="106" y="819" font-family="Arial,sans-serif" font-size="8" fill="#8993a3">Yesterday · Demo transfer</text>
+  <text x="361" y="811" text-anchor="end" font-family="Arial,sans-serif" font-size="10" font-weight="800" fill="#172033">−KES 4,200</text>
+  <rect x="29" y="837" width="372" height="40" rx="0" fill="#ffffff"/>
+  <g font-family="Arial,sans-serif" font-size="8" text-anchor="middle">
+    <text x="75" y="859" font-weight="700" fill="#0b1220">Overview</text><text x="168" y="859" fill="#8993a3">Transfers</text><text x="261" y="859" fill="#8993a3">Activity</text><text x="354" y="859" fill="#8993a3">Profile</text>
+  </g>
+  <rect x="174" y="866" width="82" height="4" rx="2" fill="#111827"/>
+</svg>
